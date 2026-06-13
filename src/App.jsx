@@ -12,7 +12,7 @@ function App() {
     const imgWrappers = gsap.utils.toArray(".img-wrapper");
 
     imgWrappers.forEach((imgWrapper) => {
-      gsap.set(imgWrapper, { height: "250px" });
+      gsap.set(imgWrapper, { scale: 0.6 });
     });
     const counter = { value: 0 };
 
@@ -32,6 +32,7 @@ function App() {
         yPercent: -100,
         opacity: 0,
         stagger: 2,
+        ease: "glide",
       })
       .to(
         ".preloader-text",
@@ -39,7 +40,7 @@ function App() {
           yPercent: 100,
           opacity: 0,
           stagger: 2,
-          ease: "power2.inOut",
+          ease: "glide",
         },
         "<1.8",
       );
@@ -67,10 +68,18 @@ function App() {
       )
       .to(".images-cont", {
         gap: 15,
-        scale: 1.5,
         duration: 1,
         ease: "glide",
       })
+      .to(
+        ".img-wrapper",
+        {
+          scale: 1,
+          duration: 1,
+          ease: "glide",
+        },
+        "<",
+      )
       .to(".not-main", {
         clipPath: "inset(0 0 100% 0)",
         duration: 1,
@@ -155,40 +164,40 @@ function App() {
           </div>
 
           <div className="absolute bottom-7 right-7 flex text-white text-7xl font-semibold">
-            <div className="number">0</div>%
+            <div className="number">0</div>
           </div>
         </div>
 
-        <div className="images-cont flex items-center h-screen justify-center gap-55">
-          <div className="img-wrapper not-main h-[400px] aspect-8/17">
+        <div className="images-cont flex items-center h-screen justify-center gap-[12vw]">
+          <div className="img-wrapper not-main h-[200px] md:h-[400px] aspect-8/17 hidden md:block">
             <img
               src="/Deidara02.webp"
               alt=""
               className="w-full h-full object-cover"
             />
           </div>
-          <div className="img-wrapper not-main h-[400px] aspect-8/17">
+          <div className="img-wrapper not-main h-[200px] md:h-[400px] aspect-8/17">
             <img
               src="public\102-1026715_pain-naruto-png-pain-akatsuki-transparent-png-removebg-preview.png"
               alt=""
               className="w-full h-full object-cover"
             />
           </div>{" "}
-          <div className="img-wrapper main-img  h-[400px] aspect-8/17">
+          <div className="img-wrapper main-img h-[200px] md:h-[400px] aspect-8/17">
             <img
               src="public\Itachi_Uchiha_29.webp"
               alt=""
               className="w-full h-full object-cover"
             />
           </div>
-          <div className="img-wrapper not-main h-[400px] aspect-8/17">
+          <div className="img-wrapper not-main h-[200px] md:h-[400px] aspect-8/17">
             <img
               src="public\499-4994146_tobi-naruto-png-naruto-akatsuki-robe-transparent-png-removebg-preview.png"
               alt=""
               className="w-full h-full object-cover"
             />
           </div>
-          <div className="img-wrapper not-main h-[400px] aspect-8/17">
+          <div className="img-wrapper not-main h-[200px] md:h-[400px] aspect-8/17 hidden md:block">
             <img
               src="public\Konan_full.webp"
               alt=""

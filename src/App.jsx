@@ -178,28 +178,28 @@ function App() {
           </div>
           <div className="img-wrapper not-main h-[200px] md:h-[400px] aspect-8/17">
             <img
-              src="public\102-1026715_pain-naruto-png-pain-akatsuki-transparent-png-removebg-preview.png"
+              src="/102-1026715_pain-naruto-png-pain-akatsuki-transparent-png-removebg-preview.png"
               alt=""
               className="w-full h-full object-cover"
             />
           </div>{" "}
           <div className="img-wrapper main-img h-[200px] md:h-[400px] aspect-8/17">
             <img
-              src="public\Itachi_Uchiha_29.webp"
+              src="/Itachi_Uchiha_29.webp"
               alt=""
               className="w-full h-full object-cover"
             />
           </div>
           <div className="img-wrapper not-main h-[200px] md:h-[400px] aspect-8/17">
             <img
-              src="public\499-4994146_tobi-naruto-png-naruto-akatsuki-robe-transparent-png-removebg-preview.png"
+              src="/499-4994146_tobi-naruto-png-naruto-akatsuki-robe-transparent-png-removebg-preview.png"
               alt=""
               className="w-full h-full object-cover"
             />
           </div>
           <div className="img-wrapper not-main h-[200px] md:h-[400px] aspect-8/17 hidden md:block">
             <img
-              src="public\Konan_full.webp"
+              src="/Konan_full.webp"
               alt=""
               className="w-full h-full object-cover"
             />
